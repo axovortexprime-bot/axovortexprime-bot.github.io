@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.axovortexprime_bot.gtavi",
+        "sha256_cert_fingerprints": ["AA:6A:A5:30:DA:4F:BA:FB:A0:CD:96:82:4A:54:DE:03:03:64:42:2C:B2:B1:BB:9E:2F:C7:3F:A6:D7:45:58:73"]
+      }
+    }]
